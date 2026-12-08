@@ -1,0 +1,6 @@
+{
+  "name": "Make Your Puppet",
+  "description": "An interactive 2D puppet-maker and live microphone puppet-show theater inspired by Lam Wai's wireframe sketch.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
